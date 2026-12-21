@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>丝绸之路 · 千年回响</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="lightbox.css">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="site-header" id="siteHeader">
+        <div class="header-inner">
+            <div class="logo">丝绸之路</div>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="打开菜单">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span><span></span><span></span>
+            </label>
+            <nav class="main-nav">
+                <a href="index.html" class="active">首页</a>
+                <a href="yx.html">沿线城市</a>
+                <a href="wh.html">文化交流</a>
+                <a href="sm.html">商贸往来</a>
+                <a href="#" class="nav-login">登录/注册</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="hero-slides" id="heroSlides">
+            <div class="hero-slide is-active" data-index="0" data-sub="驼铃古道，大漠孤烟 · 千年文明交融之路">
+                <div class="hero-slide-img" style="background-image:url('./images/lb1.jpg')"></div>
+            </div>
+            <div class="hero-slide" data-index="1" data-sub="大漠长河，商旅不绝 · 东西风物在此交汇">
+                <div class="hero-slide-img" style="background-image:url('./images/lb2.jpg')"></div>
+            </div>
+            <div class="hero-slide" data-index="2" data-sub="古城遗韵，文明互鉴 · 千年丝路生生不息">
+                <div class="hero-slide-img" style="background-image:url('./images/lb3.jpg')"></div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-vignette"></div>
+        <div class="hero-bottom-line"></div>
+        <div class="hero-content">
+            <h1 id="heroTitle" data-text="丝绸之路">丝绸之路</h1>
+            <p id="heroSub">驼铃古道，大漠孤烟 · 千年文明交融之路</p>
+        </div>
+        <div class="hero-dots" id="heroDots" role="tablist" aria-label="轮播图切换">
+            <button class="hero-dot is-active" data-index="0" aria-label="第 1 张" aria-selected="true"></button>
+            <button class="hero-dot" data-index="1" aria-label="第 2 张" aria-selected="false"></button>
+            <button class="hero-dot" data-index="2" aria-label="第 3 张" aria-selected="false"></button>
+        </div>
+    </section>
+
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img">
+                    <img class="zoomable" src="./images/jsm1.jpg" alt="荒漠驼队" data-zoom="荒漠驼队" loading="lazy">
+                </div>
+                <div class="about-text">
+                    <h2>这条路叫什么</h2>
+                    <p>丝绸之路，简称丝路，一般指陆上丝绸之路，广义上又分为陆上丝绸之路和海上丝绸之路。陆上丝绸之路起源于西汉，汉武帝派张骞出使西域开辟的以首都长安为起点，经甘肃、新疆，到中亚、西亚，并连接地中海各国的陆上通道。</p>
+                    <p>它的最初作用是运输中国古代出产的丝绸，后来成为东西方经济文化交流的重要纽带。</p>
+                    <button type="button" class="btn" id="openOverview">查看概况</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section columns-section alt-bg">
+        <div class="container">
+            <h2 class="section-title">本站栏目</h2>
+            <div class="cards-grid">
+                <div class="card tilt-card">
+                    <div class="card-img-wrap">
+                        <img class="zoomable" src="./images/yx1.jpg" alt="沿线城市" data-zoom="沿线城市" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>沿线城市</h3>
+                        <p>长安、敦煌、喀什、撒马尔罕……每一座城都是丝路明珠。</p>
+                        <a href="yx.html" class="card-link">探索城市 →</a>
+                    </div>
+                </div>
+                <div class="card tilt-card">
+                    <div class="card-img-wrap">
+                        <img class="zoomable" src="./images/wh1.jpg" alt="文化交流" data-zoom="文化交流" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>文化交流</h3>
+                        <p>佛教东传、造纸术西渐，丝路承载着文明的对话。</p>
+                        <a href="wh.html" class="card-link">了解交流 →</a>
+                    </div>
+                </div>
+                <div class="card tilt-card">
+                    <div class="card-img-wrap">
+                        <img class="zoomable" src="./images/sm1.jpg" alt="商贸往来" data-zoom="商贸往来" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>商贸往来</h3>
+                        <p>丝绸、瓷器、香料、珠宝，东西方商队川流不息。</p>
+                        <a href="sm.html" class="card-link">查看商贸 →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-cards-grid">
+                <div class="text-card">
+                    <h4>路网很长</h4>
+                    <p>陆上丝路全长约7000多公里，跨越亚欧大陆。</p>
+                </div>
+                <div class="text-card">
+                    <h4>人不只运货</h4>
+                    <p>使节、僧侣、商旅、工匠，人本身就是文化的载体。</p>
+                </div>
+                <div class="text-card">
+                    <h4>海上也有一条</h4>
+                    <p>海上丝绸之路从泉州、广州出发，连接东南亚与非洲。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 网站讲解视频 -->
+    <section class="section video-guide-section" id="videoGuide">
+        <div class="container">
+            <h2 class="section-title">网站导览</h2>
+
+            <div class="video-guide-wrap">
+                <video
+                    class="guide-video"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    poster="./images/video-poster.jpg"
+                    aria-label="丝绸之路网站讲解视频"
+                >
+                    <source src="./images/jj.mp4" type="video/mp4">
+                    您的浏览器不支持视频播放，请升级浏览器或下载视频观看。
+                </video>
+            </div>
+
+            <p class="video-guide-caption">
+                观看网站导览视频，快速了解本站栏目与使用方式。
+            </p>
+        </div>
+    </section>
+
+    <section class="section gallery-section" id="gallerySection">
+        <div class="container">
+            <h2 class="section-title">图说丝路</h2>
+            <div class="gallery-grid">
+                <figure class="gallery-item tilt-card">
+                    <img class="zoomable" src="./images/dm.jpg" alt="大漠驼铃" data-zoom="大漠驼铃" loading="lazy">
+                    <figcaption>大漠驼铃</figcaption>
+                </figure>
+                <figure class="gallery-item tilt-card">
+                    <img class="zoomable" src="./images/gc.jpg" alt="古城遗迹" data-zoom="古城遗迹" loading="lazy">
+                    <figcaption>古城遗迹</figcaption>
+                </figure>
+                <figure class="gallery-item tilt-card">
+                    <img class="zoomable" src="./images/sm.jpg" alt="商队往来" data-zoom="商队往来" loading="lazy">
+                    <figcaption>商队往来</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer" id="heritage">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>丝绸之路</h4>
+                <p>驼铃古道，大漠孤烟。本站致力于展示丝绸之路的历史、文化与遗产，传承千年文明交融的精神。</p>
+            </div>
+            <div class="footer-col">
+                <h4>栏目导航</h4>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="index.html#about">丝路概况</a></li>
+                    <li><a href="yx.html">沿线城市</a></li>
+                    <li><a href="wh.html">文化交流</a></li>
+                    <li><a href="sm.html">商贸往来</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>使用说明</h4>
+                <p>易yyyyyyyyyy</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 丝绸之路 · 千年回响 | 复古国风 · 静态展示</p>
+        </div>
+    </footer>
+
+    <!-- 丝绸之路概况弹窗 -->
+    <div class="overview-overlay" id="overviewOverlay" role="dialog" aria-modal="true" aria-labelledby="overviewTitle">
+        <div class="overview-dialog">
+            <button type="button" class="overview-close" id="overviewClose" aria-label="关闭概况">&times;</button>
+
+            <div class="overview-head">
+                <h2 id="overviewTitle">丝绸之路 · 概况</h2>
+                <p class="overview-sub">驼铃古道，大漠孤烟 · 千年文明交融之路</p>
+            </div>
+
+            <div class="overview-body">
+                <section class="overview-block">
+                    <h3>一、什么是丝绸之路</h3>
+                    <p>丝绸之路，简称丝路，一般指陆上丝绸之路，广义上又分为陆上丝绸之路和海上丝绸之路。陆上丝绸之路起源于西汉，汉武帝派张骞出使西域，开辟了以首都长安为起点，经甘肃、新疆，到中亚、西亚，并连接地中海各国的陆上通道。</p>
+                    <p>它的最初作用是运输中国古代出产的丝绸，后来成为东西方经济文化交流的重要纽带。</p>
+                </section>
+
+                <section class="overview-block">
+                    <h3>二、路线总览</h3>
+                    <div class="overview-route">
+                        <span>长安</span><em>→</em>
+                        <span>河西走廊</span><em>→</em>
+                        <span>敦煌</span><em>→</em>
+                        <span>西域绿洲</span><em>→</em>
+                        <span>中亚</span><em>→</em>
+                        <span>西亚</span><em>→</em>
+                        <span>地中海东岸</span>
+                    </div>
+                    <p class="overview-note">陆上丝路全长约 7000 多公里，跨越亚欧大陆；海上丝绸之路则从泉州、广州出发，连接东南亚与非洲。</p>
+                </section>
+
+                <section class="overview-block">
+                    <h3>三、历史沿革</h3>
+                    <ul class="overview-timeline">
+                        <li><strong>西汉</strong>：张骞两次出使西域，“凿空”之旅打通中原与西域的往来。</li>
+                        <li><strong>魏晋南北朝</strong>：政权分立，但丝路商旅与佛教东传未曾中断。</li>
+                        <li><strong>隋唐</strong>：丝路鼎盛，长安万国来朝，胡商云集，乐舞交融。</li>
+                        <li><strong>宋元</strong>：海上丝路兴起，瓷器、香料贸易繁盛；元代欧亚陆路再度畅通。</li>
+                        <li><strong>明清</strong>：海禁与陆路衰落并行，丝路逐渐转入历史记忆。</li>
+                    </ul>
+                </section>
+
+                <section class="overview-block">
+                    <h3>四、陆上与海上丝路</h3>
+                    <div class="overview-compare">
+                        <div class="compare-card">
+                            <h4>陆上丝绸之路</h4>
+                            <p>起点长安，经河西走廊、西域、中亚、西亚，终抵地中海东岸。以驼队运输丝绸、瓷器、良马为主。</p>
+                        </div>
+                        <div class="compare-card">
+                            <h4>海上丝绸之路</h4>
+                            <p>从泉州、广州等港口出发，经东南亚、印度洋，连接阿拉伯与非洲东岸。以瓷器、香料、茶叶为大宗。</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="overview-block">
+                    <h3>五、东西方交流</h3>
+                    <ul class="overview-list">
+                        <li><strong>商品</strong>：丝绸、瓷器、茶叶、香料、珠宝、良马。</li>
+                        <li><strong>技术</strong>：造纸术西传，天文历法、数学知识东来。</li>
+                        <li><strong>宗教</strong>：佛教东传，敦煌、云冈、龙门石窟相继开凿。</li>
+                        <li><strong>艺术</strong>：龟兹乐、胡旋舞传入长安，琵琶、箜篌风靡一时。</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+    <script src="lightbox.js"></script>
+</body>
+</html>

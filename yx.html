@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沿线城市 · 丝绸之路</title>
+    <link rel="stylesheet" href="yx.css">
+    <link rel="stylesheet" href="lightbox.css">
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="header-inner">
+            <div class="logo">丝绸之路</div>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="打开菜单">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span><span></span><span></span>
+            </label>
+            <nav class="main-nav">
+                <a href="index.html">首页</a>
+                <a href="yx.html" class="active">沿线城市</a>
+                <a href="wh.html">文化交流</a>
+                <a href="sm.html">商贸往来</a>
+                <a href="#" class="nav-login">登录/注册</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-bg"></div>
+            <div class="page-hero-content container">
+                <h1>沿线城市</h1>
+                <p>长安 · 敦煌 · 喀什 · 撒马尔罕 · 丝路明珠</p>
+            </div>
+        </section>
+
+        <section class="section city-section">
+            <div class="container">
+                <h2 class="section-title">丝路明珠</h2>
+                <div class="city-layout">
+                    <!-- 左侧线路列表 -->
+                    <aside class="city-rail" id="cityRail">
+                        <button class="rail-item is-active" data-target="ca">
+                            <span class="rail-index">01</span>
+                            <span class="rail-name">长安</span>
+                            <span class="rail-sub">东方起点</span>
+                        </button>
+                        <button class="rail-item" data-target="dh">
+                            <span class="rail-index">02</span>
+                            <span class="rail-name">敦煌</span>
+                            <span class="rail-sub">河西枢纽</span>
+                        </button>
+                        <button class="rail-item" data-target="gs">
+                            <span class="rail-index">03</span>
+                            <span class="rail-name">喀什</span>
+                            <span class="rail-sub">西域重镇</span>
+                        </button>
+                        <button class="rail-item" data-target="smhe">
+                            <span class="rail-index">04</span>
+                            <span class="rail-name">撒马尔罕</span>
+                            <span class="rail-sub">中亚名城</span>
+                        </button>
+                        <button class="rail-item" data-target="blh">
+                            <span class="rail-index">05</span>
+                            <span class="rail-name">巴格达</span>
+                            <span class="rail-sub">智慧宫</span>
+                        </button>
+                        <button class="rail-item" data-target="jstdb">
+                            <span class="rail-index">06</span>
+                            <span class="rail-name">君士坦丁堡</span>
+                            <span class="rail-sub">西端终点</span>
+                        </button>
+                    </aside>
+
+                    <!-- 右侧详情面板 -->
+                    <div class="city-panel">
+                        <article class="city-detail is-active" data-city="ca">
+                            <div class="city-detail-img">
+                                <img class="zoomable" src="./images/ca.jpg" alt="长安" data-zoom="长安 · 丝路起点 · 汉唐都城" loading="lazy">
+                            </div>
+                            <div class="city-detail-body">
+                                <h3>长安</h3>
+                                <p class="city-coord">东经 108.9° · 北纬 34.3° · 陕西</p>
+                                <p>丝绸之路东方起点，汉唐都城，万国来朝，胡商云集。西市胡姬、东市衣冠，驼队自此西行。</p>
+                                <div class="tags"><span class="tag">起点</span><span class="tag">汉唐</span><span class="tag">都邑</span></div>
+                            </div>
+                        </article>
+                        <article class="city-detail" data-city="dh">
+                            <div class="city-detail-img">
+                                <img class="zoomable" src="./images/dh.jpg" alt="敦煌" data-zoom="敦煌 · 莫高窟 · 河西走廊西端" loading="lazy">
+                            </div>
+                            <div class="city-detail-body">
+                                <h3>敦煌</h3>
+                                <p class="city-coord">东经 94.7° · 北纬 40.1° · 甘肃</p>
+                                <p>河西走廊西端，莫高窟千佛洞，东西方艺术交融的圣地。玉门关外，春风不度，商旅在此补给。</p>
+                                <div class="tags"><span class="tag">石窟</span><span class="tag">枢纽</span><span class="tag">关隘</span></div>
+                            </div>
+                        </article>
+                        <article class="city-detail" data-city="gs">
+                            <div class="city-detail-img">
+                                <img class="zoomable" src="./images/gs.jpg" alt="喀什" data-zoom="喀什 · 西域重镇 · 帕米尔东麓" loading="lazy">
+                            </div>
+                            <div class="city-detail-body">
+                                <h3>喀什</h3>
+                                <p class="city-coord">东经 76.0° · 北纬 39.5° · 新疆</p>
+                                <p>西域重镇，帕米尔高原东麓，南北两道在此交汇。绿洲集市上，粟特商人与于阗使者往来不绝。</p>
+                                <div class="tags"><span class="tag">西域</span><span class="tag">绿洲</span><span class="tag">分道</span></div>
+                            </div>
+                        </article>
+                        <article class="city-detail" data-city="smhe">
+                            <div class="city-detail-img">
+                                <img class="zoomable" src="./images/smhe.jpg" alt="撒马尔罕" data-zoom="撒马尔罕 · 中亚名城 · 造纸术西传节点" loading="lazy">
+                            </div>
+                            <div class="city-detail-body">
+                                <h3>撒马尔罕</h3>
+                                <p class="city-coord">东经 66.9° · 北纬 39.6° · 乌兹别克斯坦</p>
+                                <p>中亚名城，造纸术西传的关键节点，粟特商人的故乡。怛罗斯战后，纸坊在此落地，知识随纸西行。</p>
+                                <div class="tags"><span class="tag">中亚</span><span class="tag">造纸</span><span class="tag">粟特</span></div>
+                            </div>
+                        </article>
+                        <article class="city-detail" data-city="blh">
+                            <div class="city-detail-img">
+                                <img class="zoomable" src="./images/blh.jpg" alt="巴格达" data-zoom="巴格达 · 智慧宫 · 阿拔斯都城" loading="lazy">
+                            </div>
+                            <div class="city-detail-body">
+                                <h3>巴格达</h3>
+                                <p class="city-coord">东经 44.4° · 北纬 33.3° · 伊拉克</p>
+                                <p>阿拔斯王朝都城，智慧宫汇聚东西方典籍与学者。希腊、波斯、印度与中国的知识在此译介融通。</p>
+                                <div class="tags"><span class="tag">西亚</span><span class="tag">学术</span><span class="tag">译介</span></div>
+                            </div>
+                        </article>
+                        <article class="city-detail" data-city="jstdb">
+                            <div class="city-detail-img">
+                                <img class="zoomable" src="./images/jstdb.jpg" alt="君士坦丁堡" data-zoom="君士坦丁堡 · 丝路西端 · 欧亚交汇" loading="lazy">
+                            </div>
+                            <div class="city-detail-body">
+                                <h3>君士坦丁堡</h3>
+                                <p class="city-coord">东经 28.9° · 北纬 41.0° · 土耳其</p>
+                                <p>地中海东岸门户，丝绸之路西端终点，欧亚交汇之地。丝绸在此换取金币，再流向罗马与欧洲。</p>
+                                <div class="tags"><span class="tag">终点</span><span class="tag">欧亚</span><span class="tag">门户</span></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>丝绸之路</h4>
+                <p>驼铃古道，大漠孤烟。本站致力于展示丝绸之路的历史、文化与遗产，传承千年文明交融的精神。</p>
+            </div>
+            <div class="footer-col">
+                <h4>栏目导航</h4>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="yx.html">沿线城市</a></li>
+                    <li><a href="wh.html">文化交流</a></li>
+                    <li><a href="sm.html">商贸往来</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>使用说明</h4>
+                <p>本站为静态展示页面，内容仅供学习参考。部分图片来自网络，仅作示意。如需更多信息，请查阅相关文献或官方资料。</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 丝绸之路 · 千年回响 | 复古国风 · 静态展示</p>
+        </div>
+    </footer>
+
+    <script src="lightbox.js"></script>
+    <script src="yx.js"></script>
+</body>
+</html>

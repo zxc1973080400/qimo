@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商贸往来 · 丝绸之路</title>
+    <link rel="stylesheet" href="sm.css">
+    <link rel="stylesheet" href="lightbox.css">
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="header-inner">
+            <div class="logo">丝绸之路</div>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="打开菜单">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span><span></span><span></span>
+            </label>
+            <nav class="main-nav">
+                <a href="index.html">首页</a>
+                <a href="yx.html">沿线城市</a>
+                <a href="wh.html">文化交流</a>
+                <a href="sm.html" class="active">商贸往来</a>
+                <a href="#" class="nav-login">登录/注册</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>商贸往来</h1>
+                <p>丝绸 · 瓷器 · 香料 · 珠宝 · 商队川流不息</p>
+            </div>
+        </section>
+
+        <section class="section route-section alt-bg">
+            <div class="container">
+                <h2 class="section-title">商队路线</h2>
+                <div class="route-bar reveal">
+                    <div class="route-node">
+                        <span class="dot" data-video="./images/casp.mp4"></span>
+                        <span class="name">长安</span>
+                    </div>
+                    <span class="route-line"></span>
+                    <div class="route-node">
+                        <span class="dot" data-video="./images/dunhuangsp.mp4"></span>
+                        <span class="name">敦煌</span>
+                    </div>
+                    <span class="route-line"></span>
+                    <div class="route-node">
+                        <span class="dot" data-video="./images/gssp.mp4"></span>
+                        <span class="name">喀什</span>
+                    </div>
+                    <span class="route-line"></span>
+                    <div class="route-node">
+                        <span class="dot" data-video="./images/smehsp.mp4"></span>
+                        <span class="name">撒马尔罕</span>
+                    </div>
+                    <span class="route-line"></span>
+                    <div class="route-node">
+                        <span class="dot" data-video="./images/bgdsp.mp4"></span>
+                        <span class="name">巴格达</span>
+                    </div>
+                    <span class="route-line"></span>
+                    <div class="route-node">
+                        <span class="dot" data-video="./images/jstdbsp.mp4"></span>
+                        <span class="name">君士坦丁堡</span>
+                    </div>
+                </div>
+                <p class="route-note reveal">驼队自长安西行，经河西走廊、西域绿洲，越葱岭至中亚、西亚，终抵地中海东岸。</p>
+            </div>
+        </section>
+
+        <section class="section goods-section">
+            <div class="container">
+                <h2 class="section-title">丝路商货</h2>
+
+                <!-- 分类筛选条 -->
+                <div class="goods-filter" id="goodsFilter" role="tablist" aria-label="商货分类">
+                    <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">全部</button>
+                    <button class="filter-btn" data-filter="silk" role="tab" aria-selected="false">织物</button>
+                    <button class="filter-btn" data-filter="ceramic" role="tab" aria-selected="false">陶瓷</button>
+                    <button class="filter-btn" data-filter="spice" role="tab" aria-selected="false">香药</button>
+                    <button class="filter-btn" data-filter="treasure" role="tab" aria-selected="false">珍宝</button>
+                    <button class="filter-btn" data-filter="teahorse" role="tab" aria-selected="false">茶马</button>
+                    <button class="filter-btn" data-filter="ware" role="tab" aria-selected="false">器物</button>
+                </div>
+
+                <!-- 货架网格 -->
+                <div class="shelf-grid" id="shelfGrid">
+
+                    <!-- ===== 织物 ===== -->
+                    <article class="shelf-card reveal" data-cat="silk">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="./images/sc.png" alt="丝绸" data-zoom="丝绸 · 产地中原 · 远销罗马与波斯" loading="lazy">
+                            <span class="shelf-badge">织物</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>丝绸</h3>
+                                <span class="shelf-price">等价黄金</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 中原</p>
+                            <p class="shelf-desc">轻盈华美，丝路之名由此而来，远销罗马与波斯。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="silk">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e06a6a'/%3E%3Cstop offset='.45' stop-color='%23a8323e'/%3E%3Cstop offset='1' stop-color='%235a1520'/%3E%3C/linearGradient%3E%3ClinearGradient id='sh' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff' stop-opacity='.35'/%3E%3Cstop offset='.45' stop-color='%23ffffff' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23000000' stop-opacity='.5'/%3E%3C/linearGradient%3E%3Cpattern id='p' width='48' height='48' patternUnits='userSpaceOnUse'%3E%3Cpath d='M24 6 L42 24 L24 42 L6 24 Z' fill='none' stroke='%23f3c96b' stroke-width='3' opacity='.85'/%3E%3Ccircle cx='24' cy='24' r='5' fill='%23f3c96b' opacity='.9'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='480' height='360' fill='url(%23bg)'/%3E%3Crect width='480' height='360' fill='url(%23p)'/%3E%3Crect width='480' height='360' fill='url(%23sh)'/%3E%3Ctext x='240' y='340' font-size='30' text-anchor='middle' fill='%23fff3da' font-family='serif' opacity='.9'%3E锦缎%3C/text%3E%3C/svg%3E" alt="锦缎" data-zoom="锦缎 · 蜀锦云锦 · 宫廷与贵族之选" loading="lazy">
+                            <span class="shelf-badge">织物</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>锦缎</h3>
+                                <span class="shelf-price">宫廷贡品</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 蜀地 · 江南</p>
+                            <p class="shelf-desc">蜀锦、云锦纹样繁复，织金缀玉，为宫廷与贵族所重。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="silk">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23c99a66'/%3E%3Cstop offset='.5' stop-color='%238a5e38'/%3E%3Cstop offset='1' stop-color='%234a2f1a'/%3E%3C/linearGradient%3E%3Cpattern id='p' width='36' height='36' patternUnits='userSpaceOnUse'%3E%3Cpath d='M0 18 H36 M18 0 V36' stroke='%23e6cfae' stroke-width='3' opacity='.5'/%3E%3C/pattern%3E%3ClinearGradient id='sh' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff' stop-opacity='.32'/%3E%3Cstop offset='.55' stop-color='%23ffffff' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23000000' stop-opacity='.45'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='360' fill='url(%23bg)'/%3E%3Crect width='480' height='360' fill='url(%23p)'/%3E%3Crect width='480' height='360' fill='url(%23sh)'/%3E%3Ctext x='240' y='340' font-size='30' text-anchor='middle' fill='%23fff3da' font-family='serif' opacity='.9'%3E毛毯%3C/text%3E%3C/svg%3E" alt="毛毯" data-zoom="毛毯 · 波斯 · 中亚 · 商队御寒之物" loading="lazy">
+                            <span class="shelf-badge">织物</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>毛毯</h3>
+                                <span class="shelf-price">商队必备</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 波斯 · 中亚</p>
+                            <p class="shelf-desc">羊毛织造，厚实御寒，驼队长途跋涉的必备之物。</p>
+                        </div>
+                    </article>
+
+                    <!-- ===== 陶瓷 ===== -->
+                    <article class="shelf-card reveal" data-cat="ceramic">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="./images/cq.png" alt="瓷器" data-zoom="瓷器 · 景德镇 · 龙泉 · 海上丝路大宗" loading="lazy">
+                            <span class="shelf-badge">陶瓷</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>瓷器</h3>
+                                <span class="shelf-price">温润如玉</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 景德镇 · 龙泉</p>
+                            <p class="shelf-desc">青瓷白瓷，温润如玉，海上丝路的重要货物。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="ceramic">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23eef2f7'/%3E%3Cstop offset='1' stop-color='%23c7d2e0'/%3E%3C/linearGradient%3E%3ClinearGradient id='p' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f8fbff'/%3E%3Cstop offset='1' stop-color='%23c9d8ea'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='360' fill='url(%23bg)'/%3E%3Cpath d='M170 70h140l-24 60v150a40 40 0 0 1-40 40h-12a40 40 0 0 1-40-40V130z' fill='url(%23p)' stroke='%232f4a6b' stroke-width='4'/%3E%3Cpath d='M150 70h180' stroke='%232f4a6b' stroke-width='10' stroke-linecap='round'/%3E%3Cg fill='none' stroke='%23274b8f' stroke-width='5' opacity='.7'%3E%3Cpath d='M190 150q50-40 100 0M190 220q50 40 100 0M190 290q50-40 100 0'/%3E%3C/g%3E%3Cg fill='%23274b8f' opacity='.8'%3E%3Ccircle cx='215' cy='170' r='6'/%3E%3Ccircle cx='265' cy='170' r='6'/%3E%3Ccircle cx='240' cy='240' r='6'/%3E%3C/g%3E%3Ctext x='240' y='345' font-size='30' text-anchor='middle' fill='%232f4a6b' font-family='serif' opacity='.85'%3E青花瓷%3C/text%3E%3C/svg%3E" alt="青花瓷" data-zoom="青花瓷 · 元代成熟 · 远销中东与欧洲" loading="lazy">
+                            <span class="shelf-badge">陶瓷</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>青花瓷</h3>
+                                <span class="shelf-price">跨文化审美</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 景德镇</p>
+                            <p class="shelf-desc">纹样融合波斯与伊斯兰元素，成为跨文化审美的典范。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="ceramic">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23e8f6f3'/%3E%3Cstop offset='1' stop-color='%239fd6d0'/%3E%3C/linearGradient%3E%3ClinearGradient id='p' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23d9f0ec'/%3E%3Cstop offset='.5' stop-color='%238fd0c8'/%3E%3Cstop offset='1' stop-color='%232f8f8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='360' fill='url(%23bg)'/%3E%3Cpath d='M190 90c0 40-40 50-40 110s40 80 90 80 90-20 90-80-40-70-40-110z' fill='url(%23p)' stroke='%231e6b66' stroke-width='4'/%3E%3Cpath d='M205 90h70' stroke='%231e6b66' stroke-width='12' stroke-linecap='round'/%3E%3Cg fill='%23ffffff' opacity='.65'%3E%3Ccircle cx='210' cy='180' r='10'/%3E%3Ccircle cx='260' cy='220' r='8'/%3E%3Ccircle cx='230' cy='250' r='6'/%3E%3C/g%3E%3Ctext x='240' y='345' font-size='30' text-anchor='middle' fill='%231e6b66' font-family='serif' opacity='.85'%3E琉璃器%3C/text%3E%3C/svg%3E" alt="琉璃器" data-zoom="琉璃器 · 波斯 · 罗马 · 吹制玻璃" loading="lazy">
+                            <span class="shelf-badge">陶瓷</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>琉璃器</h3>
+                                <span class="shelf-price">异域奇珍</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 波斯 · 罗马</p>
+                            <p class="shelf-desc">吹制玻璃与琉璃瓶，色泽晶莹，为中原所珍视。</p>
+                        </div>
+                    </article>
+
+                    <!-- ===== 香药 ===== -->
+                    <article class="shelf-card reveal" data-cat="spice">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="./images/xl.png" alt="香料" data-zoom="香料 · 南亚 · 阿拉伯 · 胡椒乳香没药" loading="lazy">
+                            <span class="shelf-badge">香药</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>香料</h3>
+                                <span class="shelf-price">价比黄金</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 南亚 · 阿拉伯</p>
+                            <p class="shelf-desc">胡椒、乳香、没药，价比黄金，风行东方。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="spice">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f3ece0'/%3E%3Cstop offset='1' stop-color='%23d8c9a8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='360' fill='url(%23bg)'/%3E%3Cg fill='%23a8763e'%3E%3Cpath d='M120 150c40-40 80-40 120 0-40 40-80 40-120 0z'/%3E%3Cpath d='M240 210c40-40 80-40 120 0-40 40-80 40-120 0z'/%3E%3C/g%3E%3Cg fill='%236b8f5a'%3E%3Cpath d='M180 90c20-30 50-30 70 0-20 30-50 30-70 0z'/%3E%3Cpath d='M300 130c20-30 50-30 70 0-20 30-50 30-70 0z'/%3E%3C/g%3E%3Cg fill='%23c9a96a'%3E%3Ccircle cx='150' cy='250' r='18'/%3E%3Ccircle cx='220' cy='270' r='14'/%3E%3Ccircle cx='330' cy='260' r='18'/%3E%3C/g%3E%3Ctext x='240' y='345' font-size='30' text-anchor='middle' fill='%236b4d2e' font-family='serif' opacity='.85'%3E药材%3C/text%3E%3C/svg%3E" alt="药材" data-zoom="药材 · 西域 · 南亚 · 乳香没药与西域草药" loading="lazy">
+                            <span class="shelf-badge">香药</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>药材</h3>
+                                <span class="shelf-price">医家所重</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 西域 · 南亚</p>
+                            <p class="shelf-desc">乳香、没药与西域草药，随商队东来，为医家所重。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="spice">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ece3d2'/%3E%3Cstop offset='1' stop-color='%23b99a7b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='360' fill='url(%23bg)'/%3E%3Cg stroke='%236b4d2e' stroke-width='10' stroke-linecap='round'%3E%3Cpath d='M240 300V90'/%3E%3Cpath d='M240 160l-70-40M240 200l70-40M240 240l-60-30'/%3E%3C/g%3E%3Cg fill='%238a6a44'%3E%3Cellipse cx='150' cy='110' rx='40' ry='20' transform='rotate(-25 150 110)'/%3E%3Cellipse cx='330' cy='150' rx='40' ry='20' transform='rotate(25 330 150)'/%3E%3Cellipse cx='170' cy='200' rx='36' ry='18' transform='rotate(-18 170 200)'/%3E%3C/g%3E%3Cg fill='%23b99a7b' opacity='.8'%3E%3Ccircle cx='240' cy='120' r='10'/%3E%3Ccircle cx='240' cy='180' r='10'/%3E%3Ccircle cx='240' cy='240' r='10'/%3E%3C/g%3E%3Ctext x='240' y='345' font-size='30' text-anchor='middle' fill='%236b4d2e' font-family='serif' opacity='.85'%3E香木%3C/text%3E%3C/svg%3E" alt="香木" data-zoom="香木 · 东南亚 · 檀香沉香" loading="lazy">
+                            <span class="shelf-badge">香药</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>香木</h3>
+                                <span class="shelf-price">焚香雅事</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 东南亚</p>
+                            <p class="shelf-desc">檀香、沉香，海上丝路贩运，为焚香与礼佛所贵。</p>
+                        </div>
+                    </article>
+
+                    <!-- ===== 珍宝 ===== -->
+                    <article class="shelf-card reveal" data-cat="treasure">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="./images/zb.png" alt="珠宝" data-zoom="珠宝 · 波斯 · 天竺 · 玛瑙琉璃珍珠宝石" loading="lazy">
+                            <span class="shelf-badge">珍宝</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>珠宝</h3>
+                                <span class="shelf-price">装点宫廷</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 波斯 · 天竺</p>
+                            <p class="shelf-desc">玛瑙、琉璃、珍珠、宝石，装点宫廷与市井。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="treasure">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='45%25' r='60%25'%3E%3Cstop offset='0' stop-color='%23f6c36b'/%3E%3Cstop offset='.5' stop-color='%23c96a2b'/%3E%3Cstop offset='1' stop-color='%237a2f14'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='480' height='360' fill='%23f2e7d5'/%3E%3Ccircle cx='180' cy='160' r='50' fill='url(%23g)'/%3E%3Ccircle cx='280' cy='140' r='36' fill='url(%23g)'/%3E%3Ccircle cx='320' cy='230' r='30' fill='url(%23g)'/%3E%3Ccircle cx='150' cy='250' r='26' fill='url(%23g)'/%3E%3Cg fill='%23fff3da' opacity='.7'%3E%3Ccircle cx='170' cy='148' r='9'/%3E%3Ccircle cx='272' cy='130' r='7'/%3E%3Ccircle cx='312' cy='220' r='6'/%3E%3C/g%3E%3Ctext x='240' y='345' font-size='30' text-anchor='middle' fill='%237a2f14' font-family='serif' opacity='.85'%3E玛瑙%3C/text%3E%3C/svg%3E" alt="玛瑙" data-zoom="玛瑙 · 波斯 · 天竺 · 缠丝玛瑙珠饰" loading="lazy">
+                            <span class="shelf-badge">珍宝</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>玛瑙</h3>
+                                <span class="shelf-price">珠饰之珍</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 波斯 · 天竺</p>
+                            <p class="shelf-desc">缠丝玛瑙制成珠饰与器皿，色泽温润，贵族所好。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="treasure">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23eef5f0'/%3E%3Cstop offset='1' stop-color='%239fd6b8'/%3E%3C/linearGradient%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23bfe3cf'/%3E%3Cstop offset='1' stop-color='%235f9c7d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='360' fill='url(%23bg)'/%3E%3Ccircle cx='240' cy='170' r='95' fill='url(%23g)'/%3E%3Ccircle cx='240' cy='170' r='55' fill='%23eef5f0'/%3E%3Ccircle cx='240' cy='170' r='30' fill='url(%23g)'/%3E%3Cg stroke='%23ffffff' stroke-width='4' opacity='.6'%3E%3Cpath d='M170 120l140 100M310 120L170 220'/%3E%3C/g%3E%3Ctext x='240' y='345' font-size='30' text-anchor='middle' fill='%233f6b55' font-family='serif' opacity='.85'%3E玉石%3C/text%3E%3C/svg%3E" alt="玉石" data-zoom="玉石 · 于阗 · 和田 · 丝路西运之璞玉" loading="lazy">
+                            <span class="shelf-badge">珍宝</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>玉石</h3>
+                                <span class="shelf-price">君子之德</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 于阗 · 和田</p>
+                            <p class="shelf-desc">和田美玉西运东输，琢为礼器，象征君子之德。</p>
+                        </div>
+                    </article>
+
+                    <!-- ===== 茶马 ===== -->
+                    <article class="shelf-card reveal" data-cat="teahorse">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="./images/cy.png" alt="茶叶" data-zoom="茶叶 · 江南 · 巴蜀 · 外销大宗" loading="lazy">
+                            <span class="shelf-badge">茶马</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>茶叶</h3>
+                                <span class="shelf-price">外销大宗</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 江南 · 巴蜀</p>
+                            <p class="shelf-desc">唐宋以后茶风渐盛，与丝绸瓷器并称外销大宗。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="teahorse">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="./images/lm.png" alt="良马" data-zoom="良马 · 西域 · 大宛 · 汗血宝马" loading="lazy">
+                            <span class="shelf-badge">茶马</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>良马</h3>
+                                <span class="shelf-price">充实军伍</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 西域 · 大宛</p>
+                            <p class="shelf-desc">汗血宝马、天马西来，中原以其充实军伍与驿道。</p>
+                        </div>
+                    </article>
+
+                    <!-- ===== 器物 ===== -->
+                    <article class="shelf-card reveal" data-cat="ware">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f2e9dc'/%3E%3Cstop offset='1' stop-color='%23b99a7b'/%3E%3C/linearGradient%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233d2a1c'/%3E%3Cstop offset='1' stop-color='%231b120b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='360' fill='url(%23bg)'/%3E%3Cpath d='M150 110c0 60-30 90-30 130s30 50 120 50 120-10 120-50-30-70-30-130z' fill='url(%23g)'/%3E%3Cpath d='M150 110h180' stroke='%237b5e3b' stroke-width='14' stroke-linecap='round'/%3E%3Cg fill='none' stroke='%23c9a96a' stroke-width='6' opacity='.8'%3E%3Cpath d='M180 200q60-40 120 0M180 240q60 40 120 0'/%3E%3C/g%3E%3Ctext x='240' y='345' font-size='30' text-anchor='middle' fill='%235e432b' font-family='serif' opacity='.85'%3E漆器%3C/text%3E%3C/svg%3E" alt="漆器" data-zoom="漆器 · 中原 · 楚汉漆艺 · 轻巧华美" loading="lazy">
+                            <span class="shelf-badge">器物</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>漆器</h3>
+                                <span class="shelf-price">轻巧华美</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 中原</p>
+                            <p class="shelf-desc">楚汉漆艺，髹漆描金，轻巧华美，为丝路西传器物。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="ware">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f4efe4'/%3E%3Cstop offset='1' stop-color='%23c9a96a'/%3E%3C/linearGradient%3E%3CradialGradient id='g' cx='50%25' cy='45%25' r='60%25'%3E%3Cstop offset='0' stop-color='%23e8c96b'/%3E%3Cstop offset='1' stop-color='%238a6a2b'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='480' height='360' fill='url(%23bg)'/%3E%3Ccircle cx='240' cy='170' r='100' fill='url(%23g)'/%3E%3Ccircle cx='240' cy='170' r='72' fill='none' stroke='%236b4d1e' stroke-width='6'/%3E%3Ccircle cx='240' cy='170' r='24' fill='%236b4d1e'/%3E%3Cg stroke='%236b4d1e' stroke-width='6'%3E%3Cpath d='M240 70v30M240 240v30M140 170h30M310 170h30'/%3E%3C/g%3E%3Ctext x='240' y='345' font-size='30' text-anchor='middle' fill='%235e432b' font-family='serif' opacity='.85'%3E铜镜%3C/text%3E%3C/svg%3E" alt="铜镜" data-zoom="铜镜 · 汉唐 · 工艺精湛 · 西域出土" loading="lazy">
+                            <span class="shelf-badge">器物</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>铜镜</h3>
+                                <span class="shelf-price">工艺精湛</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 汉唐</p>
+                            <p class="shelf-desc">汉唐铜镜工艺精湛，随商队西传，西域多地均有出土。</p>
+                        </div>
+                    </article>
+
+                    <article class="shelf-card reveal" data-cat="ware">
+                        <div class="shelf-img">
+                            <img class="zoomable" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%232e1d12'/%3E%3Cstop offset='1' stop-color='%235a3a22'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='360' fill='url(%23bg)'/%3E%3Cg fill='none' stroke='%23e8c99b' stroke-width='10' stroke-linecap='round'%3E%3Cpath d='M150 300c-30-90 0-160 40-190'/%3E%3Cpath d='M330 300c30-90 0-160-40-190'/%3E%3Cpath d='M190 300c0-80 20-150 50-180'/%3E%3Cpath d='M290 300c0-80-20-150-50-180'/%3E%3C/g%3E%3Cg fill='%23c9a96a'%3E%3Ccircle cx='150' cy='300' r='14'/%3E%3Ccircle cx='330' cy='300' r='14'/%3E%3Ccircle cx='240' cy='120' r='12'/%3E%3C/g%3E%3Cg fill='%23e8c99b' opacity='.8'%3E%3Ccircle cx='210' cy='180' r='7'/%3E%3Ccircle cx='270' cy='180' r='7'/%3E%3Ccircle cx='200' cy='240' r='7'/%3E%3Ccircle cx='280' cy='240' r='7'/%3E%3C/g%3E%3Ctext x='240' y='340' font-size='30' text-anchor='middle' fill='%23e8c99b' font-family='serif' opacity='.85'%3E乐器%3C/text%3E%3C/svg%3E" alt="乐器" data-zoom="乐器 · 西域 · 胡乐东传 · 琵琶箜篌" loading="lazy">
+                            <span class="shelf-badge">器物</span>
+                        </div>
+                        <div class="shelf-body">
+                            <div class="shelf-head">
+                                <h3>乐器</h3>
+                                <span class="shelf-price">胡乐东传</span>
+                            </div>
+                            <p class="shelf-origin">产地 · 西域</p>
+                            <p class="shelf-desc">琵琶、箜篌、羯鼓随胡乐东传，风靡长安宫廷与市井。</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>丝绸之路</h4>
+                <p>驼铃古道，大漠孤烟。本站致力于展示丝绸之路的历史、文化与遗产，传承千年文明交融的精神。</p>
+            </div>
+            <div class="footer-col">
+                <h4>栏目导航</h4>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="yx.html">沿线城市</a></li>
+                    <li><a href="wh.html">文化交流</a></li>
+                    <li><a href="sm.html">商贸往来</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>使用说明</h4>
+                <p>本站为静态展示页面，内容仅供学习参考。部分图片来自网络，仅作示意。如需更多信息，请查阅相关文献或官方资料。</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 丝绸之路 · 千年回响 | 复古国风 · 静态展示</p>
+        </div>
+    </footer>
+
+    <script src="lightbox.js"></script>
+    <script src="sm.js"></script>
+</body>
+</html>
